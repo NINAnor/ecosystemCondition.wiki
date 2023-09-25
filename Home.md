@@ -7,7 +7,7 @@ Here is a list of ecosystem condition indicator names that you can find in this 
 
 | ID | Name used on GitHub| Norwegian name used in the report | Label name (for tagging _issues_)| Synonyms |
 | -- | ------------------ | --------------------------------- | -------------------------------- | -------- |
-| 1  | Slitasje           | Slitasje                          | Slitasje | Slitasje og kjørespor|
+| 1  | -| -                          | -| -|
 | 2  | Vegetation regrowth | Gjengroing                       | Vegetation  | Vegetation regrowth/encroachment (gjengroing)
 | 3  | Median summer temperature | Sommertemperatur | Climate indicators | ...
 | 4  | Alien species | Fravær av fremmede arter | alien species indicator | ...

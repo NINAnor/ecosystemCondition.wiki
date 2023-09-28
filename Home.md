@@ -8,7 +8,8 @@ Here is a list of ecosystem condition indicator names that you can find in this 
 | ID | Name used on GitHub| Norwegian name used in the report | Label name (for tagging _issues_)| Synonyms | abb.|
 | -- | ------------------ | --------------------------------- | -------------------------------- | -------- | ---- |
 | 2  | Enchroachemnt | Gjengroing  | INDICATOR - enchroachment| Vegetation regrowth/encroachment (gjengroing) | enc |
-| 3  | Median summer temperature | Sommertemperatur | INDICATOR - Climate indicators | ...| mst |
+| 3  | Climate indicators | Klimaindikatorer| INDICATOR - Climate indicators | ...| cli |
+| 3.1  | Median summer temperature | Sommertemperatur | INDICATOR - Climate indicators | ...| mst |
 | 4  | Alien species | Fravær av fremmede arter | INDICATOR - alien species| ... | ali |
 | 5  | Anthropogenic disturbance to soil and vegetation | Slitasje | INDICATOR - slitasje indicator | Slitasje og kjørespor | adsv |
 | 6  | Functional plant indicators | Planteindikatorer | INDICATOR - Functional plant indicators | ... | fpi |

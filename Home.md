@@ -17,8 +17,8 @@ Here is a list of ecosystem condition indicator names that you can find in this 
 | 7.1| Deviation from expected vertebrate herbivore biomass | Beitedyr | Trophic level biomass ratio indicators | ...
 | 7.2| Deviation from expected carnivore biomass | Rovdyr| Trophic level biomass ratio indicators | ...
 | 8 | NDVI | Primærproduksjon | INDICATOR - NDVI | ...| 
-| 8.1 | NDVI - Naturally open ecosystems | NDVI | INDICATOR - NDVI | ...|
-| 8.2 | NDVI - Semi-natural ecosystems | NDVI | INDICATOR - NDVI | ...|
-| 8.3 | NDVI - wetlands | NDVI | INDICATOR - NDVI | ...|
+| 8.1 | NDVI - Naturally open ecosystems | Primærproduksjon | INDICATOR - NDVI | ...|
+| 8.2 | NDVI - Semi-natural ecosystems | Primærproduksjon | INDICATOR - NDVI | ...|
+| 8.3 | NDVI - wetlands | Primærproduksjon | INDICATOR - NDVI | ...|
  
 

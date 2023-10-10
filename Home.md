@@ -25,3 +25,4 @@ Here is a list of ecosystem condition indicator names that you can find in this 
 | 8.3 | NDVI - wetlands | Primærproduksjon | INDICATOR - NDVI | ...| ndviw |
  
 
+
